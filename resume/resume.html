@@ -1,0 +1,398 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Padmanabham Kiran — Resume</title>
+    <style>
+      /*
+       * Print-first resume. Rendered to PDF with headless Chrome:
+       *   chrome --headless=new --print-to-pdf=public/resume.pdf resume/resume.html
+       * Content mirrors src/data/portfolio.js — edit there first, then here.
+       */
+      @page {
+        size: A4;
+        margin: 12mm 13mm 11mm;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html {
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+
+      /* Screen preview only — approximates the printed page box. */
+      @media screen {
+        body {
+          padding: 12mm 13mm;
+          max-width: 210mm;
+          margin: 0 auto;
+          box-shadow: 0 0 0 1px #e5e7eb;
+        }
+      }
+
+      body {
+        margin: 0;
+        font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+        font-size: 8.9pt;
+        line-height: 1.34;
+        color: #1a1f2b;
+        background: #fff;
+      }
+
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+
+      /* ---------------------------------------------------------------- header */
+      .head {
+        display: flex;
+        align-items: flex-end;
+        justify-content: space-between;
+        gap: 10mm;
+        padding-bottom: 3.2mm;
+        border-bottom: 2.2px solid #2f6bff;
+      }
+
+      .name {
+        font-size: 19pt;
+        font-weight: 700;
+        letter-spacing: 0.3pt;
+        line-height: 1;
+        margin: 0;
+        color: #0b1220;
+        white-space: nowrap;
+      }
+
+      .role {
+        margin: 1.4mm 0 0;
+        font-size: 9.6pt;
+        font-weight: 600;
+        letter-spacing: 1.4pt;
+        text-transform: uppercase;
+        color: #2f6bff;
+      }
+
+      .contact {
+        text-align: right;
+        font-size: 8.4pt;
+        color: #414b5c;
+        line-height: 1.55;
+        white-space: nowrap;
+      }
+
+      .contact strong {
+        color: #1a1f2b;
+        font-weight: 600;
+      }
+
+      /* -------------------------------------------------------------- sections */
+      section {
+        margin-top: 3.2mm;
+        break-inside: avoid;
+      }
+
+      h2 {
+        margin: 0 0 1.6mm;
+        font-size: 8.4pt;
+        font-weight: 700;
+        letter-spacing: 2pt;
+        text-transform: uppercase;
+        color: #2f6bff;
+        display: flex;
+        align-items: center;
+        gap: 2.5mm;
+      }
+
+      h2::after {
+        content: '';
+        flex: 1;
+        height: 1px;
+        background: #dfe4ee;
+      }
+
+      p {
+        margin: 0;
+      }
+
+      .summary {
+        color: #2b3444;
+        text-align: justify;
+      }
+
+      /* ----------------------------------------------------------------- rows */
+      .entry {
+        margin-bottom: 2.4mm;
+      }
+
+      .entry:last-child {
+        margin-bottom: 0;
+      }
+
+      .entry-head {
+        display: flex;
+        align-items: baseline;
+        justify-content: space-between;
+        gap: 4mm;
+      }
+
+      .entry-title {
+        font-size: 9.8pt;
+        font-weight: 600;
+        color: #0b1220;
+      }
+
+      .entry-title span {
+        font-weight: 400;
+        color: #2f6bff;
+      }
+
+      .entry-meta {
+        font-size: 8.4pt;
+        color: #5b6577;
+        white-space: nowrap;
+      }
+
+      .entry-sub {
+        font-size: 8.6pt;
+        color: #5b6577;
+        margin-top: 0.3mm;
+      }
+
+      ul {
+        margin: 1.2mm 0 0;
+        padding-left: 4.2mm;
+      }
+
+      li {
+        margin-bottom: 0.7mm;
+        color: #2b3444;
+      }
+
+      li::marker {
+        color: #2f6bff;
+      }
+
+      .stack {
+        margin-top: 0.9mm;
+        font-size: 8.2pt;
+        color: #5b6577;
+      }
+
+      .stack b {
+        color: #1a1f2b;
+        font-weight: 600;
+      }
+
+      /* --------------------------------------------------------------- skills */
+      .skills {
+        display: grid;
+        grid-template-columns: 32mm 1fr;
+        row-gap: 1mm;
+        column-gap: 4mm;
+        font-size: 8.6pt;
+      }
+
+      .skills dt {
+        font-weight: 600;
+        color: #0b1220;
+      }
+
+      .skills dd {
+        margin: 0;
+        color: #2b3444;
+      }
+
+      /* --------------------------------------------------------- achievements */
+      .two-col {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 0 6mm;
+      }
+
+      .mini .t {
+        font-weight: 600;
+        color: #0b1220;
+      }
+
+      .mini .m {
+        font-size: 8.3pt;
+        color: #5b6577;
+      }
+    </style>
+  </head>
+
+  <body>
+    <header class="head">
+      <div>
+        <h1 class="name">PADMANABHAM KIRAN</h1>
+        <p class="role">Full Stack Web Developer</p>
+      </div>
+      <div class="contact">
+        <div><strong>padmanabhamkiran9@gmail.com</strong></div>
+        <div>+91 91821 69738 &nbsp;·&nbsp; Visakhapatnam, Andhra Pradesh, India</div>
+        <div>linkedin.com/in/padmanabham-kiran &nbsp;·&nbsp; github.com/padmanabhamkiran1234</div>
+      </div>
+    </header>
+
+    <section>
+      <h2>Professional Summary</h2>
+      <p class="summary">
+        Full Stack Web Developer with 3+ years of experience shipping production web applications with
+        React.js, Node.js, Express.js and MongoDB. Delivered the Hyni Fashion Studios boutique e-commerce
+        platform end to end — storefront, REST APIs, role-based authentication, inventory, orders and
+        deployment. Strong foundation in data structures and algorithms, with working knowledge of AWS,
+        Docker and CI/CD gained on the job.
+      </p>
+    </section>
+
+    <section>
+      <h2>Technical Skills</h2>
+      <dl class="skills">
+        <dt>Languages</dt>
+        <dd>JavaScript, TypeScript, Python, Java, C#</dd>
+
+        <dt>Frontend</dt>
+        <dd>React.js, HTML, CSS, Tailwind CSS</dd>
+
+        <dt>Backend</dt>
+        <dd>Node.js, Express.js, REST APIs, Microservices, JWT, WebSockets</dd>
+
+        <dt>Databases</dt>
+        <dd>MongoDB, Mongoose, MySQL, SQL</dd>
+
+        <dt>Cloud &amp; DevOps</dt>
+        <dd>AWS, Docker, CI/CD (GitLab, Jenkins), Kubernetes, Terraform</dd>
+
+        <dt>Automation &amp; AI</dt>
+        <dd>Selenium, Gemini API, Graphviz, Cloudinary</dd>
+
+        <dt>Practices</dt>
+        <dd>Unit &amp; integration testing, debugging, data structures &amp; algorithms, system design</dd>
+      </dl>
+    </section>
+
+    <section>
+      <h2>Experience</h2>
+
+      <div class="entry">
+        <div class="entry-head">
+          <div class="entry-title">Kodewar Technologies <span>— Full Stack Web Developer</span></div>
+          <div class="entry-meta">Sept 2026 – Present · Visakhapatnam</div>
+        </div>
+        <ul>
+          <li>
+            Built the Hyni Fashion Studios boutique e-commerce platform end to end, from first commit to
+            production deployment.
+          </li>
+          <li>
+            Developed the React.js storefront and the Node.js/Express/MongoDB backend, with JWT
+            authentication and role-based access for Admin, Customer, Wholesale and Employee users.
+          </li>
+          <li>
+            Implemented category and product management, inventory and stock control, cart and wishlist,
+            checkout, order management, manual UPI payment verification, shipping calculation and an admin
+            dashboard.
+          </li>
+          <li>
+            Integrated Cloudinary media management and handled production deployment and integration.
+          </li>
+        </ul>
+        <div class="stack"><b>Stack:</b> React.js · Node.js · Express.js · MongoDB · Mongoose · JWT · Cloudinary</div>
+      </div>
+
+      <div class="entry">
+        <div class="entry-head">
+          <div class="entry-title">Fusion Engineering Tech <span>— Full Stack Web Developer</span></div>
+          <div class="entry-meta">July 2023 – April 2026</div>
+        </div>
+        <ul>
+          <li>Built and maintained scalable React.js and Node.js applications.</li>
+          <li>Developed and integrated REST APIs consumed by web clients.</li>
+          <li>Implemented JWT authentication and authorisation across services.</li>
+          <li>Supported CI/CD pipeline integration and worked on AWS deployments.</li>
+        </ul>
+        <div class="stack"><b>Stack:</b> React.js · Node.js · REST APIs · JWT · CI/CD · AWS</div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Selected Projects</h2>
+
+      <div class="entry">
+        <div class="entry-head">
+          <div class="entry-title">Hyni Fashion Studios <span>— Boutique E-commerce Platform</span></div>
+          <div class="entry-meta">2026</div>
+        </div>
+        <div class="entry-sub">
+          Production e-commerce build covering catalog, inventory, cart, checkout, order processing and
+          administration, with four user roles and manual UPI payment verification.
+          <span class="stack"><b>Stack:</b> React.js · Node.js · Express.js · MongoDB · JWT · Cloudinary</span>
+        </div>
+      </div>
+
+      <div class="entry">
+        <div class="entry-head">
+          <div class="entry-title">Automated Job Application System <span>— Python Automation</span></div>
+          <div class="entry-meta">2025</div>
+        </div>
+        <div class="entry-sub">
+          Selenium-driven application workflow that uses the Gemini API to generate tailored resumes for each
+          posting. <span class="stack"><b>Stack:</b> Python · Selenium · Gemini API</span>
+        </div>
+      </div>
+
+      <div class="entry">
+        <div class="entry-head">
+          <div class="entry-title">Concept Diagram Generator <span>— AI Visualisation Tool</span></div>
+          <div class="entry-meta">2025</div>
+        </div>
+        <div class="entry-sub">
+          Converts structured model responses into high-resolution, deterministic concept diagrams through
+          Graphviz. <span class="stack"><b>Stack:</b> Python · Gemini API · Graphviz</span>
+        </div>
+      </div>
+
+      <div class="entry">
+        <div class="entry-head">
+          <div class="entry-title">Contacts Application <span>— Full Stack CRUD + Security</span></div>
+          <div class="entry-meta">2024</div>
+        </div>
+        <div class="entry-sub">
+          Full CRUD contact management with JWT session handling and IP-based blocking for abuse control.
+          <span class="stack"><b>Stack:</b> React.js · Node.js · Express.js · MongoDB · JWT</span>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      <div class="entry-head">
+        <div class="entry-title">Bachelor of Technology — Computer Science</div>
+        <div class="entry-meta">Aug 2019 – April 2023 · CGPA 7.89 / 10</div>
+      </div>
+      <div class="entry-sub">Aditya Institute of Technology and Management — Andhra Pradesh, India</div>
+    </section>
+
+    <section>
+      <h2>Achievements &amp; Certifications</h2>
+      <div class="two-col">
+        <div class="mini">
+          <div class="t">Coding Competition Winner <span style="color: #2f6bff">·</span> Aug 2021</div>
+          <div class="m">First place, inter-departmental coding competition — timed algorithmic problems.</div>
+        </div>
+        <div class="mini">
+          <div class="t">AWS Cloud Fundamentals <span style="color: #2f6bff">·</span> 2022</div>
+          <div class="m">Udemy — core AWS services, infrastructure and cloud deployment basics.</div>
+        </div>
+        <div class="mini">
+          <div class="t">.NET Core MVC <span style="color: #2f6bff">·</span> 2025</div>
+          <div class="m">Udemy — MVC architecture, routing, EF patterns and layered design.</div>
+        </div>
+      </div>
+    </section>
+  </body>
+</html>
